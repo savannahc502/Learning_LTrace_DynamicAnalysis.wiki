@@ -6,3 +6,6 @@ Contains notes on how I setup the custom container provided to the class by the 
 
 ## [[Analyzing the Output of LTrace]]
 Contains notes on the output files provided by the LTrace Analysis.
+
+## [[Discovering the Artifacts]]
+Contains notes on finding the artifacts found by the report within the filesystem on the malware. 
