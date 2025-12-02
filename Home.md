@@ -9,3 +9,7 @@ Contains notes on the output files provided by the LTrace Analysis.
 
 ## [[Discovering the Artifacts]]
 Contains notes on finding the artifacts found by the report within the filesystem on the malware. 
+
+## [[Sample1 Yara Rules]]
+
+See the [Yara rules](https://github.com/savannahc502/collaborative_yara_rules/tree/main/sample1_campaign_detection) from Connor East's, Savannah Ciak's, and Lily Pouliot's formal report for the Yara Rules that detect IoCs specific to this sample campaign. 
