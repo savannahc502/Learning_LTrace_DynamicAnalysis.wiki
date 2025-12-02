@@ -30,7 +30,7 @@ File Path | Access Type | Purpose
 Home Directory | Directory Listing | Check for SSH credentials
 
 ## Bash Script to Locate Artifacts
-I created a [bash script](https://github.com/savannahc502/Learning_LTrace_DynamicAnalysis/blob/main/read_found_artifacts) that uses the `cat` command to read the content of the files used by the malware.
+I created a [bash script](https://github.com/savannahc502/Learning_LTrace_DynamicAnalysis/blob/main/read_found_artifacts.sh) that uses the `cat` command to read the content of the files used by the malware.
 
 However, some of the artifacts listed in the "to find" tables were not found after running the script. This is because after running the malware, the remaining files on the system are: 
 * /tmp/test_script.sh - Executable shell script
