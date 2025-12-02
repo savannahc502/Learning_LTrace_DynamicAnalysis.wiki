@@ -38,3 +38,5 @@ However, some of the artifacts listed in the "to find" tables were not found aft
 * /tmp/test.service - Systemd service file
 * /tmp/crontab_test - Cron job entry
 * /tmp/test_renamed.txt - Renamed file
+
+This is why the output of the script may be "No such file or directory" for some of the file names listed in the previous section. The malware will create files and then delete them to try and cover its tracks. 
